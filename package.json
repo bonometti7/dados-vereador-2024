@@ -1,7 +1,7 @@
 {
   "name": "mcp-vereador-2024",
-  "version": "1.0.0",
-  "description": "Números da eleição de vereador de 2024 em cada município do Brasil (TSE, compilados pelo PoliticAI) e servidor MCP para consultá-los.",
+  "version": "1.1.0",
+  "description": "Votos e gastos da eleição de vereador de 2024 em cada município do Brasil (TSE, compilados pelo PoliticAI) e servidor MCP para consultá-los.",
   "type": "module",
   "bin": {
     "mcp-vereador-2024": "mcp/servidor.mjs"

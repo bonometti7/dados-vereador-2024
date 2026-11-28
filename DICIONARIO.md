@@ -16,6 +16,15 @@ vereador). Eleição ordinária de 06/10/2024 (código 619 no TSE), cargo de ver
 | `menorVotacaoEleito` | inteiro | Votos do último eleito (o eleito com menos votos). |
 | `maiorVotacaoNaoEleito` | inteiro | Votos do candidato mais votado que ficou sem vaga. |
 | `candidatos` | inteiro | Candidatos a vereador que aparecem no arquivo de votação do TSE no município (inclusive com zero voto). |
+| `medianaGastoEleito` | decimal (R$) | Gasto mediano dos eleitos: soma das despesas contratadas declaradas ao TSE por candidato. |
+| `medianaGastoNaoEleito` | decimal (R$) | Gasto mediano de quem não se elegeu. |
+| `maiorGastoEleito` | decimal (R$) | Maior gasto entre os eleitos do município. |
+| `medianaCustoPorVotoEleito` | decimal (R$) | Mediana de (gasto ÷ votos nominais) entre os eleitos. |
+| `pctReceitaFefcEleitos` | decimal (%) | Parte das receitas dos eleitos que veio do Fundo Especial de Financiamento de Campanha. |
+
+Os cinco campos de gasto vêm da prestação de contas de 2024 (arquivos `despesas_contratadas_candidatos_2024` e
+`receitas_candidatos_2024`), contas finais, e só consideram candidatos que registraram alguma receita ou despesa.
+O gasto inclui despesas pagas com recurso estimável (doação de serviço ou cessão de bem).
 
 ## Arquivos
 
@@ -25,6 +34,8 @@ vereador). Eleição ordinária de 06/10/2024 (código 619 no TSE), cargo de ver
 | `dados/uf/<UF>.json` | `{"campos": [...], "municipios": [[...], ...]}`: cada linha segue a ordem de `campos`. |
 | `dados/resumo.json` | Totais do país e medianas por faixa de eleitorado (até 10 mil, 10 a 50 mil, 50 a 200 mil, 200 mil a 1 milhão, mais de 1 milhão). |
 | `dados/capitais.json` | As 26 capitais, em ordem de eleitorado. |
+| `dados/vereador-2024-gastos.csv` | Gastos por município: candidatos, candidatos com contas, gasto mediano de eleitos e não eleitos, maior gasto de eleito, custo por voto, gasto total e peso do fundo eleitoral. |
+| `dados/gastos-resumo.json` | Gastos do país e por faixa de eleitorado, origem do dinheiro dos eleitos e % de eleitos por quarto de gasto dentro do município. |
 
 ## Cuidados de leitura
 
@@ -32,6 +43,7 @@ vereador). Eleição ordinária de 06/10/2024 (código 619 no TSE), cargo de ver
   os votos de cada partido mudam.
 - Votação individual alta não garante vaga: a cadeira é do partido que fez quociente. Por isso
   `maiorVotacaoNaoEleito` pode ser maior que `menorVotacaoEleito`.
+- Gasto maior não prova que o dinheiro elegeu: candidato com base, mandato ou partido forte também arrecada mais.
 - Municípios sem eleitos na totalização (eleição anulada, pendente ou sub judice na data da extração) ficaram
   de fora.
 - O cálculo das sobras (Código Eleitoral, art. 109) não está na base: depende do resultado de todos os

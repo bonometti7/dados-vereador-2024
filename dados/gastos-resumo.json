@@ -1,0 +1,138 @@
+{
+  "fonte": "TSE, Portal de Dados Abertos: prestacao_de_contas_eleitorais_candidatos_2024 e votacao_candidato_munzona_2024",
+  "regras": "Vereador, eleição 619, prestação de contas final; gasto = despesas contratadas; medianas só de quem prestou contas.",
+  "brasil": {
+    "candidatosComContas": 408199,
+    "eleitos": 58127,
+    "medianaGastoEleito": 3000.0,
+    "medianaGastoNaoEleito": 710.0,
+    "medianaCustoPorVotoEleito": 6.73,
+    "pctSemGasto": 35.1,
+    "pctReceitaEleitos": {
+      "fefc": 53.2,
+      "fundoPartidario": 1.8,
+      "proprios": 10.5,
+      "pessoasFisicas": 31.3,
+      "estimavel": 13.9
+    },
+    "pctEleitosPorQuartilDeGasto": {
+      "1": 6.3,
+      "2": 8.2,
+      "3": 13.9,
+      "4": 28.9
+    }
+  },
+  "faixas": [
+    {
+      "faixa": "Até 10 mil eleitores",
+      "candidatosComContas": 118324,
+      "eleitos": 26273,
+      "medianaGastoEleito": 1500.0,
+      "medianaGastoNaoEleito": 301.0,
+      "medianaCustoPorVotoEleito": 6.01,
+      "pctSemGasto": 38.4,
+      "pctReceitaEleitos": {
+        "fefc": 46.5,
+        "fundoPartidario": 1.5,
+        "proprios": 16.3,
+        "pessoasFisicas": 30.0,
+        "estimavel": 26.6
+      },
+      "pctEleitosPorQuartilDeGasto": {
+        "1": 15.1,
+        "2": 17.8,
+        "3": 22.4,
+        "4": 34.2
+      }
+    },
+    {
+      "faixa": "De 10 mil a 50 mil",
+      "candidatosComContas": 173996,
+      "eleitos": 23301,
+      "medianaGastoEleito": 3788.0,
+      "medianaGastoNaoEleito": 569.0,
+      "medianaCustoPorVotoEleito": 5.99,
+      "pctSemGasto": 35.8,
+      "pctReceitaEleitos": {
+        "fefc": 41.4,
+        "fundoPartidario": 1.7,
+        "proprios": 14.7,
+        "pessoasFisicas": 38.1,
+        "estimavel": 19.8
+      },
+      "pctEleitosPorQuartilDeGasto": {
+        "1": 4.1,
+        "2": 6.6,
+        "3": 14.1,
+        "4": 29.2
+      }
+    },
+    {
+      "faixa": "De 50 mil a 200 mil",
+      "candidatosComContas": 76333,
+      "eleitos": 6077,
+      "medianaGastoEleito": 14082.5,
+      "medianaGastoNaoEleito": 1205.11,
+      "medianaCustoPorVotoEleito": 10.33,
+      "pctSemGasto": 34.2,
+      "pctReceitaEleitos": {
+        "fefc": 40.0,
+        "fundoPartidario": 1.6,
+        "proprios": 13.5,
+        "pessoasFisicas": 41.7,
+        "estimavel": 14.5
+      },
+      "pctEleitosPorQuartilDeGasto": {
+        "1": 0.7,
+        "2": 1.4,
+        "3": 5.9,
+        "4": 24.0
+      }
+    },
+    {
+      "faixa": "De 200 mil a 1 milhão",
+      "candidatosComContas": 31559,
+      "eleitos": 2020,
+      "medianaGastoEleito": 60894.3,
+      "medianaGastoNaoEleito": 4150.0,
+      "medianaCustoPorVotoEleito": 16.53,
+      "pctSemGasto": 26.6,
+      "pctReceitaEleitos": {
+        "fefc": 57.8,
+        "fundoPartidario": 2.0,
+        "proprios": 8.4,
+        "pessoasFisicas": 30.1,
+        "estimavel": 10.8
+      },
+      "pctEleitosPorQuartilDeGasto": {
+        "1": 0.2,
+        "2": 0.7,
+        "3": 2.9,
+        "4": 22.0
+      }
+    },
+    {
+      "faixa": "Mais de 1 milhão",
+      "candidatosComContas": 7987,
+      "eleitos": 456,
+      "medianaGastoEleito": 275407.54,
+      "medianaGastoNaoEleito": 14546.0,
+      "medianaCustoPorVotoEleito": 22.65,
+      "pctSemGasto": 14.9,
+      "pctReceitaEleitos": {
+        "fefc": 72.7,
+        "fundoPartidario": 2.1,
+        "proprios": 3.8,
+        "pessoasFisicas": 18.8,
+        "estimavel": 5.3
+      },
+      "pctEleitosPorQuartilDeGasto": {
+        "1": 0.0,
+        "2": 0.1,
+        "3": 1.2,
+        "4": 21.6
+      }
+    }
+  ],
+  "municipios": 5545
+}

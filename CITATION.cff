@@ -1,11 +1,11 @@
 cff-version: 1.2.0
 message: "Se usar estes dados, cite: PoliticAI (politicai.ia.br), a partir de dados do TSE."
-title: "Vereador 2024: quantos votos elegeram em cada município"
+title: "Vereador 2024: quantos votos e quanto dinheiro elegeram em cada município"
 type: dataset
 authors:
   - name: "PoliticAI"
     website: "https://politicai.ia.br"
-version: "1.0.0"
+version: "1.1.0"
 date-released: "2026-11-28"
 license: CC-BY-4.0
 repository-code: "https://github.com/bonometti7/dados-vereador-2024"
@@ -13,8 +13,9 @@ url: "https://politicai.ia.br/relatorio-vereador-2028/"
 abstract: >-
   Números da eleição de vereador de 2024 nos 5.545 municípios do Brasil:
   eleitorado, comparecimento, votos válidos, cadeiras, quociente eleitoral,
-  votação mínima de 10%, votação do último eleito, mais votado sem vaga e
-  candidatos. Calculados a partir do Portal de Dados Abertos do TSE.
+  votação mínima de 10%, votação do último eleito, mais votado sem vaga,
+  candidatos e gastos de campanha. Calculados a partir do Portal de Dados
+  Abertos do TSE.
 keywords:
   - eleições
   - vereador

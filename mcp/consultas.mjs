@@ -6,6 +6,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 
 const PASTA = new URL('../dados/uf/', import.meta.url);
 const RESUMO = new URL('../dados/resumo.json', import.meta.url);
+const GASTOS = new URL('../dados/gastos-resumo.json', import.meta.url);
 
 export const FONTE =
   'TSE, Portal de Dados Abertos (resultados de 2024), compilado pelo PoliticAI (https://politicai.ia.br). Licença CC BY 4.0.';
@@ -95,6 +96,17 @@ export function consultarMunicipio({ municipio, uf } = {}) {
     maisVotadoSemVagaPassouDoUltimoEleito: m.maiorVotacaoNaoEleito > m.menorVotacaoEleito,
     ultimoEleitoEmPctDoQuociente: Math.round((m.menorVotacaoEleito / m.quociente) * 1000) / 10,
     prefeitoPodeTerSegundoTurno: m.eleitorado > 200_000,
+    gastos2024:
+      m.medianaGastoEleito == null
+        ? null
+        : {
+            medianaGastoEleitoReais: m.medianaGastoEleito,
+            medianaGastoNaoEleitoReais: m.medianaGastoNaoEleito,
+            maiorGastoEleitoReais: m.maiorGastoEleito,
+            medianaCustoPorVotoEleitoReais: m.medianaCustoPorVotoEleito,
+            pctReceitaDosEleitosVindaDoFundoEleitoral: m.pctReceitaFefcEleitos,
+            nota: 'Despesas contratadas declaradas ao TSE (inclui doação em serviço ou bem); medianas entre quem registrou receita ou despesa.',
+          },
     notas: [
       'Quociente eleitoral: votos válidos divididos pelas cadeiras (Código Eleitoral, art. 106).',
       'Votação mínima individual: 10% do quociente para ocupar vaga (Código Eleitoral, art. 108).',
@@ -119,11 +131,22 @@ export function compararMunicipios({ municipio, uf, quantos = 5 } = {}) {
       cadeiras: m.cadeiras,
       quocienteEleitoral: m.quociente,
       votacaoDoUltimoEleito: m.menorVotacaoEleito,
+      medianaGastoEleitoReais: m.medianaGastoEleito ?? null,
     }));
   return { municipio: alvo.municipio, uf: alvo.uf, eleitorado: alvo.eleitorado, parecidos, fonte: FONTE };
 }
 
-/** Totais do país e medianas por faixa de eleitorado. */
+/** Totais do país e medianas por faixa de eleitorado, com os gastos de campanha de 2024. */
 export function resumoNacional() {
-  return { ...JSON.parse(readFileSync(RESUMO, 'utf-8')), fonte: FONTE };
+  const gastos = JSON.parse(readFileSync(GASTOS, 'utf-8'));
+  return {
+    ...JSON.parse(readFileSync(RESUMO, 'utf-8')),
+    gastos2024: {
+      brasil: gastos.brasil,
+      faixas: gastos.faixas,
+      leitura:
+        'pctEleitosPorQuartilDeGasto: % de eleitos em cada quarto de gasto dentro do próprio município (1 = quem menos gastou). Mostra associação, não causa.',
+    },
+    fonte: FONTE,
+  };
 }

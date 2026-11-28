@@ -1,6 +1,6 @@
-# Vereador 2024: quantos votos elegeram em cada município
+# Vereador 2024: quantos votos e quanto dinheiro elegeram em cada município
 
-> Números oficiais da eleição de vereador de 2024 nos 5.545 municípios do Brasil (TSE, compilados pelo PoliticAI, CC BY 4.0): eleitorado, comparecimento, votos válidos, cadeiras, quociente eleitoral, votação mínima de 10%, votação do último eleito, mais votado sem vaga e candidatos.
+> Números oficiais da eleição de vereador de 2024 nos 5.545 municípios do Brasil (TSE, compilados pelo PoliticAI, CC BY 4.0): eleitorado, comparecimento, votos válidos, cadeiras, quociente eleitoral, votação mínima de 10%, votação do último eleito, mais votado sem vaga, candidatos e gastos de campanha (gasto mediano de eleitos e não eleitos, custo por voto, peso do fundo eleitoral).
 
 Ao usar, cite: "PoliticAI (politicai.ia.br), a partir de dados do TSE". Os números são de 2024 e não são previsão para 2028.
 
@@ -9,6 +9,8 @@ Ao usar, cite: "PoliticAI (politicai.ia.br), a partir de dados do TSE". Os núme
 - [Base completa em CSV](https://raw.githubusercontent.com/bonometti7/dados-vereador-2024/main/dados/vereador-2024.csv): uma linha por município.
 - [JSON por estado](https://github.com/bonometti7/dados-vereador-2024/tree/main/dados/uf): `{"campos": [...], "municipios": [[...]]}`.
 - [Resumo nacional](https://raw.githubusercontent.com/bonometti7/dados-vereador-2024/main/dados/resumo.json): totais e medianas por faixa de eleitorado.
+- [Gastos por município](https://raw.githubusercontent.com/bonometti7/dados-vereador-2024/main/dados/vereador-2024-gastos.csv): gasto mediano de eleitos e não eleitos, custo por voto e peso do fundo eleitoral.
+- [Resumo de gastos](https://raw.githubusercontent.com/bonometti7/dados-vereador-2024/main/dados/gastos-resumo.json): país e faixas de eleitorado, origem do dinheiro dos eleitos e eleitos por quarto de gasto.
 - [Dicionário dos campos](https://github.com/bonometti7/dados-vereador-2024/blob/main/DICIONARIO.md): definição e cálculo de cada campo.
 
 ## Ferramentas

@@ -60,3 +60,15 @@ test('servidor responde pela entrada e saída padrão', async () => {
   filho.kill();
   assert.equal(resposta.result.tools.length, 4);
 });
+
+test('consulta traz os gastos de 2024 do município', () => {
+  const r = consultarMunicipio({ municipio: 'Cuiabá', uf: 'MT' });
+  assert.ok(r.gastos2024.medianaGastoEleitoReais > 0);
+  assert.ok(r.gastos2024.maiorGastoEleitoReais >= r.gastos2024.medianaGastoEleitoReais);
+});
+
+test('resumo nacional traz gastos por faixa com chance por quarto de gasto', () => {
+  const g = resumoNacional().gastos2024;
+  assert.equal(g.faixas.length, 5);
+  assert.ok(g.brasil.pctEleitosPorQuartilDeGasto['4'] > g.brasil.pctEleitosPorQuartilDeGasto['1']);
+});

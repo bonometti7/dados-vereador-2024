@@ -10,7 +10,12 @@
   "barreira": 10511,
   "menorVotacaoEleito": 22306,
   "maiorVotacaoNaoEleito": 37571,
-  "candidatos": 979
+  "candidatos": 979,
+  "medianaGastoEleito": 1102365.27,
+  "medianaGastoNaoEleito": 30905.33,
+  "maiorGastoEleito": 4252647.77,
+  "medianaCustoPorVotoEleito": 24.68,
+  "pctReceitaFefcEleitos": 80.0
  },
  {
   "uf": "RJ",
@@ -23,7 +28,12 @@
   "barreira": 5916,
   "menorVotacaoEleito": 12675,
   "maiorVotacaoNaoEleito": 25844,
-  "candidatos": 995
+  "candidatos": 995,
+  "medianaGastoEleito": 498566.79,
+  "medianaGastoNaoEleito": 15000.0,
+  "maiorGastoEleito": 1953329.19,
+  "medianaCustoPorVotoEleito": 24.15,
+  "pctReceitaFefcEleitos": 82.7
  },
  {
   "uf": "MG",
@@ -36,7 +46,12 @@
   "barreira": 2904,
   "menorVotacaoEleito": 4702,
   "maiorVotacaoNaoEleito": 8727,
-  "candidatos": 844
+  "candidatos": 844,
+  "medianaGastoEleito": 293956.15,
+  "medianaGastoNaoEleito": 8449.0,
+  "maiorGastoEleito": 858224.48,
+  "medianaCustoPorVotoEleito": 23.8,
+  "pctReceitaFefcEleitos": 72.0
  },
  {
   "uf": "BA",
@@ -49,7 +64,12 @@
   "barreira": 3119,
   "menorVotacaoEleito": 6904,
   "maiorVotacaoNaoEleito": 8564,
-  "candidatos": 810
+  "candidatos": 810,
+  "medianaGastoEleito": 341557.74,
+  "medianaGastoNaoEleito": 13730.0,
+  "maiorGastoEleito": 601460.77,
+  "medianaCustoPorVotoEleito": 26.24,
+  "pctReceitaFefcEleitos": 62.8
  },
  {
   "uf": "CE",
@@ -62,7 +82,12 @@
   "barreira": 3090,
   "menorVotacaoEleito": 4992,
   "maiorVotacaoNaoEleito": 12177,
-  "candidatos": 735
+  "candidatos": 735,
+  "medianaGastoEleito": 152789.4,
+  "medianaGastoNaoEleito": 15000.0,
+  "maiorGastoEleito": 682506.71,
+  "medianaCustoPorVotoEleito": 14.12,
+  "pctReceitaFefcEleitos": 63.1
  },
  {
   "uf": "AM",
@@ -75,7 +100,12 @@
   "barreira": 2561,
   "menorVotacaoEleito": 3466,
   "maiorVotacaoNaoEleito": 8374,
-  "candidatos": 814
+  "candidatos": 814,
+  "medianaGastoEleito": 175574.7,
+  "medianaGastoNaoEleito": 20000.0,
+  "maiorGastoEleito": 700945.05,
+  "medianaCustoPorVotoEleito": 21.12,
+  "pctReceitaFefcEleitos": 55.0
  },
  {
   "uf": "PR",
@@ -88,7 +118,12 @@
   "barreira": 2143,
   "menorVotacaoEleito": 3062,
   "maiorVotacaoNaoEleito": 8655,
-  "candidatos": 732
+  "candidatos": 732,
+  "medianaGastoEleito": 173356.05,
+  "medianaGastoNaoEleito": 10716.35,
+  "maiorGastoEleito": 673034.18,
+  "medianaCustoPorVotoEleito": 19.43,
+  "pctReceitaFefcEleitos": 51.5
  },
  {
   "uf": "PE",
@@ -101,7 +136,12 @@
   "barreira": 2401,
   "menorVotacaoEleito": 4985,
   "maiorVotacaoNaoEleito": 9432,
-  "candidatos": 488
+  "candidatos": 488,
+  "medianaGastoEleito": 207835.72,
+  "medianaGastoNaoEleito": 11968.98,
+  "maiorGastoEleito": 1272237.59,
+  "medianaCustoPorVotoEleito": 17.92,
+  "pctReceitaFefcEleitos": 77.8
  },
  {
   "uf": "RS",
@@ -114,7 +154,12 @@
   "barreira": 1923,
   "menorVotacaoEleito": 2669,
   "maiorVotacaoNaoEleito": 4856,
-  "candidatos": 511
+  "candidatos": 511,
+  "medianaGastoEleito": 226072.5,
+  "medianaGastoNaoEleito": 14140.0,
+  "maiorGastoEleito": 516840.24,
+  "medianaCustoPorVotoEleito": 23.47,
+  "pctReceitaFefcEleitos": 65.8
  },
  {
   "uf": "PA",
@@ -127,7 +172,12 @@
   "barreira": 2263,
   "menorVotacaoEleito": 5331,
   "maiorVotacaoNaoEleito": 7477,
-  "candidatos": 552
+  "candidatos": 552,
+  "medianaGastoEleito": 143998.06,
+  "medianaGastoNaoEleito": 10000.0,
+  "maiorGastoEleito": 463110.0,
+  "medianaCustoPorVotoEleito": 19.42,
+  "pctReceitaFefcEleitos": 65.6
  },
  {
   "uf": "GO",
@@ -140,7 +190,12 @@
   "barreira": 1835,
   "menorVotacaoEleito": 3607,
   "maiorVotacaoNaoEleito": 6039,
-  "candidatos": 653
+  "candidatos": 653,
+  "medianaGastoEleito": 225793.68,
+  "medianaGastoNaoEleito": 13983.5,
+  "maiorGastoEleito": 771540.42,
+  "medianaCustoPorVotoEleito": 31.54,
+  "pctReceitaFefcEleitos": 47.6
  },
  {
   "uf": "MA",
@@ -153,7 +208,12 @@
   "barreira": 1858,
   "menorVotacaoEleito": 3757,
   "maiorVotacaoNaoEleito": 6045,
-  "candidatos": 496
+  "candidatos": 496,
+  "medianaGastoEleito": 197058.91,
+  "medianaGastoNaoEleito": 21093.92,
+  "maiorGastoEleito": 634959.17,
+  "medianaCustoPorVotoEleito": 29.05,
+  "pctReceitaFefcEleitos": 51.7
  },
  {
   "uf": "MS",
@@ -166,7 +226,12 @@
   "barreira": 1506,
   "menorVotacaoEleito": 2426,
   "maiorVotacaoNaoEleito": 3922,
-  "candidatos": 464
+  "candidatos": 464,
+  "medianaGastoEleito": 160000.0,
+  "medianaGastoNaoEleito": 30000.0,
+  "maiorGastoEleito": 409907.81,
+  "medianaCustoPorVotoEleito": 34.74,
+  "pctReceitaFefcEleitos": 81.0
  },
  {
   "uf": "AL",
@@ -179,7 +244,12 @@
   "barreira": 1689,
   "menorVotacaoEleito": 5311,
   "maiorVotacaoNaoEleito": 6105,
-  "candidatos": 305
+  "candidatos": 305,
+  "medianaGastoEleito": 300000.0,
+  "medianaGastoNaoEleito": 30000.0,
+  "maiorGastoEleito": 333981.53,
+  "medianaCustoPorVotoEleito": 30.63,
+  "pctReceitaFefcEleitos": 77.6
  },
  {
   "uf": "PI",
@@ -192,7 +262,12 @@
   "barreira": 1614,
   "menorVotacaoEleito": 2925,
   "maiorVotacaoNaoEleito": 5797,
-  "candidatos": 466
+  "candidatos": 466,
+  "medianaGastoEleito": 201518.44,
+  "medianaGastoNaoEleito": 21287.5,
+  "maiorGastoEleito": 309051.08,
+  "medianaCustoPorVotoEleito": 29.77,
+  "pctReceitaFefcEleitos": 55.0
  },
  {
   "uf": "RN",
@@ -205,7 +280,12 @@
   "barreira": 1370,
   "menorVotacaoEleito": 3086,
   "maiorVotacaoNaoEleito": 5180,
-  "candidatos": 421
+  "candidatos": 421,
+  "medianaGastoEleito": 152926.0,
+  "medianaGastoNaoEleito": 13195.77,
+  "maiorGastoEleito": 423835.59,
+  "medianaCustoPorVotoEleito": 28.2,
+  "pctReceitaFefcEleitos": 58.5
  },
  {
   "uf": "PB",
@@ -218,7 +298,12 @@
   "barreira": 1455,
   "menorVotacaoEleito": 2994,
   "maiorVotacaoNaoEleito": 5418,
-  "candidatos": 435
+  "candidatos": 435,
+  "medianaGastoEleito": 102263.0,
+  "medianaGastoNaoEleito": 10000.0,
+  "maiorGastoEleito": 400677.03,
+  "medianaCustoPorVotoEleito": 20.32,
+  "pctReceitaFefcEleitos": 62.3
  },
  {
   "uf": "MT",
@@ -231,7 +316,12 @@
   "barreira": 1173,
   "menorVotacaoEleito": 1964,
   "maiorVotacaoNaoEleito": 3675,
-  "candidatos": 416
+  "candidatos": 416,
+  "medianaGastoEleito": 144647.46,
+  "medianaGastoNaoEleito": 18500.0,
+  "maiorGastoEleito": 633649.69,
+  "medianaCustoPorVotoEleito": 39.32,
+  "pctReceitaFefcEleitos": 29.5
  },
  {
   "uf": "SE",
@@ -244,7 +334,12 @@
   "barreira": 1167,
   "menorVotacaoEleito": 2271,
   "maiorVotacaoNaoEleito": 2905,
-  "candidatos": 469
+  "candidatos": 469,
+  "medianaGastoEleito": 199887.79,
+  "medianaGastoNaoEleito": 24260.4,
+  "maiorGastoEleito": 285555.79,
+  "medianaCustoPorVotoEleito": 45.47,
+  "pctReceitaFefcEleitos": 87.7
  },
  {
   "uf": "SC",
@@ -257,7 +352,12 @@
   "barreira": 1187,
   "menorVotacaoEleito": 2235,
   "maiorVotacaoNaoEleito": 3013,
-  "candidatos": 298
+  "candidatos": 298,
+  "medianaGastoEleito": 67791.37,
+  "medianaGastoNaoEleito": 15442.86,
+  "maiorGastoEleito": 186337.88,
+  "medianaCustoPorVotoEleito": 17.25,
+  "pctReceitaFefcEleitos": 57.5
  },
  {
   "uf": "RO",
@@ -270,7 +370,12 @@
   "barreira": 1111,
   "menorVotacaoEleito": 2009,
   "maiorVotacaoNaoEleito": 2734,
-  "candidatos": 413
+  "candidatos": 413,
+  "medianaGastoEleito": 125012.65,
+  "medianaGastoNaoEleito": 20000.0,
+  "maiorGastoEleito": 249231.5,
+  "medianaCustoPorVotoEleito": 42.01,
+  "pctReceitaFefcEleitos": 60.5
  },
  {
   "uf": "AP",
@@ -283,7 +388,12 @@
   "barreira": 1032,
   "menorVotacaoEleito": 2327,
   "maiorVotacaoNaoEleito": 3881,
-  "candidatos": 258
+  "candidatos": 258,
+  "medianaGastoEleito": 100000.0,
+  "medianaGastoNaoEleito": 59995.75,
+  "maiorGastoEleito": 194854.1,
+  "medianaCustoPorVotoEleito": 25.37,
+  "pctReceitaFefcEleitos": 78.2
  },
  {
   "uf": "AC",
@@ -296,7 +406,12 @@
   "barreira": 942,
   "menorVotacaoEleito": 2106,
   "maiorVotacaoNaoEleito": 3774,
-  "candidatos": 295
+  "candidatos": 295,
+  "medianaGastoEleito": 103400.0,
+  "medianaGastoNaoEleito": 27000.0,
+  "maiorGastoEleito": 183418.1,
+  "medianaCustoPorVotoEleito": 32.57,
+  "pctReceitaFefcEleitos": 84.5
  },
  {
   "uf": "ES",
@@ -309,7 +424,12 @@
   "barreira": 878,
   "menorVotacaoEleito": 1541,
   "maiorVotacaoNaoEleito": 2628,
-  "candidatos": 278
+  "candidatos": 278,
+  "medianaGastoEleito": 45900.0,
+  "medianaGastoNaoEleito": 5600.0,
+  "maiorGastoEleito": 193234.02,
+  "medianaCustoPorVotoEleito": 18.64,
+  "pctReceitaFefcEleitos": 36.8
  },
  {
   "uf": "RR",
@@ -322,7 +442,12 @@
   "barreira": 760,
   "menorVotacaoEleito": 1445,
   "maiorVotacaoNaoEleito": 3266,
-  "candidatos": 280
+  "candidatos": 280,
+  "medianaGastoEleito": 115550.0,
+  "medianaGastoNaoEleito": 31453.0,
+  "maiorGastoEleito": 507615.47,
+  "medianaCustoPorVotoEleito": 52.93,
+  "pctReceitaFefcEleitos": 69.1
  },
  {
   "uf": "TO",
@@ -335,6 +460,11 @@
   "barreira": 691,
   "menorVotacaoEleito": 818,
   "maiorVotacaoNaoEleito": 1679,
-  "candidatos": 313
+  "candidatos": 313,
+  "medianaGastoEleito": 93894.13,
+  "medianaGastoNaoEleito": 30000.0,
+  "maiorGastoEleito": 786926.17,
+  "medianaCustoPorVotoEleito": 46.98,
+  "pctReceitaFefcEleitos": 72.2
  }
 ]

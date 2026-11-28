@@ -11,7 +11,7 @@ import { createInterface } from 'node:readline';
 import { fileURLToPath } from 'node:url';
 import { buscarMunicipio, compararMunicipios, consultarMunicipio, resumoNacional } from './consultas.mjs';
 
-const VERSAO = '1.0.0';
+const VERSAO = '1.1.0';
 const PROTOCOLO_PADRAO = '2025-06-18';
 
 const UF = { type: 'string', description: 'Sigla do estado, ex.: SP, MT, RO. O DF não elege vereador.' };
@@ -29,7 +29,7 @@ export const FERRAMENTAS = [
   {
     name: 'consultar_municipio',
     title: 'Votos para vereador em um município',
-    description: 'Quantos votos elegeram um vereador em 2024 no município: cadeiras, quociente eleitoral, votação mínima de 10%, votação do último eleito, mais votado sem vaga, comparecimento e candidatos por vaga. Fonte: TSE, compilado pelo PoliticAI.',
+    description: 'Quantos votos e quanto dinheiro elegeram um vereador em 2024 no município: cadeiras, quociente eleitoral, votação mínima de 10%, votação do último eleito, mais votado sem vaga, comparecimento, candidatos por vaga, gasto mediano de eleitos e não eleitos, custo por voto e peso do fundo eleitoral. Fonte: TSE, compilado pelo PoliticAI.',
     inputSchema: { type: 'object', properties: { municipio: MUNICIPIO, uf: UF }, required: ['municipio', 'uf'] },
     annotations: { readOnlyHint: true },
     executar: consultarMunicipio,
@@ -49,7 +49,7 @@ export const FERRAMENTAS = [
   {
     name: 'resumo_nacional',
     title: 'Resumo nacional de vereador 2024',
-    description: 'Totais do país (municípios, candidatos, eleitos) e medianas por faixa de eleitorado: quociente e votação do último eleito.',
+    description: 'Totais do país e medianas por faixa de eleitorado: quociente, votação do último eleito, gasto de campanha de eleitos e não eleitos, custo por voto, origem do dinheiro e chance de eleição por quarto de gasto.',
     inputSchema: { type: 'object', properties: {} },
     annotations: { readOnlyHint: true },
     executar: resumoNacional,

@@ -1,9 +1,10 @@
-# Vereador 2024: quantos votos elegeram em cada município
+# Vereador 2024: quantos votos e quanto dinheiro elegeram em cada município
 
 Números oficiais da eleição de vereador de 2024 nos **5.545 municípios** do Brasil, organizados para quem
 analisa eleições, escreve sobre política ou constrói ferramentas: eleitorado, comparecimento, votos válidos,
 cadeiras, **quociente eleitoral**, **votação mínima de 10%**, **votação do último eleito**, mais votado que
-ficou sem vaga e número de candidatos.
+ficou sem vaga e número de candidatos, e os **gastos de campanha**: gasto mediano de eleitos e não eleitos, custo
+por voto, maior gasto de eleito e quanto do dinheiro veio do fundo eleitoral.
 
 Fonte: [Portal de Dados Abertos do TSE](https://dadosabertos.tse.jus.br/), resultados de 2024. Compilação e
 cálculo: [PoliticAI](https://politicai.ia.br). Licença dos dados: **CC BY 4.0**.
@@ -18,6 +19,10 @@ cálculo: [PoliticAI](https://politicai.ia.br). Licença dos dados: **CC BY 4.0*
 - Em quantas Câmaras alguém com mais votos que o último eleito ficou de fora? (84,2% delas.)
 - Qual a mediana do último eleito nas cidades até 10 mil eleitores? (153 votos.) E nas acima de 1 milhão? (4.985.)
 - Quais municípios têm mais de 200 mil eleitores e podem ter segundo turno para prefeito?
+- Quanto gastou quem se elegeu? (R$ 3.000 na mediana do país; R$ 1.500 nas cidades até 10 mil eleitores; R$ 275 mil
+  nas com mais de 1 milhão.)
+- Quem gasta mais se elege mais? (Entre os 25% que mais gastaram na própria cidade, 28,9% se elegeram; entre os 25%
+  que menos gastaram, 6,3%. É associação, não causa.)
 
 ## Arquivos
 
@@ -27,8 +32,11 @@ cálculo: [PoliticAI](https://politicai.ia.br). Licença dos dados: **CC BY 4.0*
 | [`dados/uf/`](dados/uf/) | Um JSON por estado, compacto, para aplicações web. |
 | [`dados/resumo.json`](dados/resumo.json) | Totais do país e medianas por faixa de eleitorado. |
 | [`dados/capitais.json`](dados/capitais.json) | As 26 capitais. |
+| [`dados/vereador-2024-gastos.csv`](dados/vereador-2024-gastos.csv) | Gastos de campanha por município (só agregados, sem dado individual). |
+| [`dados/gastos-resumo.json`](dados/gastos-resumo.json) | Gastos do país e por faixa, origem do dinheiro e eleitos por quarto de gasto. |
 | [`DICIONARIO.md`](DICIONARIO.md) | O que é cada campo e como foi calculado. |
-| [`scripts/vereador_2024.py`](scripts/vereador_2024.py) | Refaz tudo a partir dos arquivos do TSE. |
+| [`scripts/vereador_2024.py`](scripts/vereador_2024.py) | Refaz os votos a partir dos arquivos do TSE. |
+| [`scripts/gastos_vereador_2024.py`](scripts/gastos_vereador_2024.py) | Refaz os gastos lendo a prestação de contas direto do TSE, sem baixar o zip de 1,3 GB. |
 | [`mcp/`](mcp/) | Servidor MCP para assistentes de IA consultarem a base. |
 
 ## Usar os dados
@@ -81,9 +89,9 @@ Ou, com o repositório clonado: `"command": "node", "args": ["/caminho/dados-ver
 | Ferramenta | O que faz |
 |---|---|
 | `buscar_municipio` | Acha o município pelo nome (parcial, com ou sem acento) e devolve a UF. |
-| `consultar_municipio` | Números de 2024 do município, com quociente, mínimo de 10% e último eleito. |
+| `consultar_municipio` | Votos e gastos de 2024 do município: quociente, mínimo de 10%, último eleito, gasto mediano e custo por voto. |
 | `comparar_municipios` | Municípios do mesmo estado com eleitorado parecido. |
-| `resumo_nacional` | Totais do país e medianas por faixa de eleitorado. |
+| `resumo_nacional` | Totais do país e medianas por faixa, com gastos, origem do dinheiro e eleitos por quarto de gasto. |
 
 Testes: `npm test` (Node 18 ou mais novo).
 
@@ -93,6 +101,9 @@ Testes: `npm test` (Node 18 ou mais novo).
   `votacao_candidato_munzona_2024` e `detalhe_votacao_munzona_2024` do Portal de Dados Abertos do TSE.
 - Votos válidos = nominais válidos + legenda válidos, somados por zona.
 - Cadeiras = candidatos com situação ELEITO POR QP ou ELEITO POR MÉDIA na totalização mais recente.
+- Gastos: soma das despesas contratadas de cada candidato na prestação de contas final de 2024 (arquivos
+  `despesas_contratadas_candidatos_2024` e `receitas_candidatos_2024`); medianas só entre quem registrou receita ou
+  despesa. Nenhum nome, CPF ou fornecedor é gravado.
 - Quociente eleitoral pelo [Código Eleitoral, art. 106](https://www.planalto.gov.br/ccivil_03/leis/l4737compilado.htm);
   votação mínima = 10% do quociente (art. 108).
 
@@ -109,6 +120,7 @@ Detalhes e limitações em [`DICIONARIO.md`](DICIONARIO.md).
 
 Official 2024 Brazilian city council (vereador) election figures for all 5,545 municipalities: electorate,
 turnout, valid votes, seats, electoral quotient, the 10% individual threshold, votes of the last elected
-councillor, the highest-voted candidate left without a seat, and number of candidates. Source: Brazil's
+councillor, the highest-voted candidate left without a seat, number of candidates, and campaign spending
+(median spending of elected and non-elected candidates, cost per vote, share of public campaign fund). Source: Brazil's
 Superior Electoral Court (TSE) open data, compiled by [PoliticAI](https://politicai.ia.br). Data under
 CC BY 4.0, code under MIT. Includes a dependency-free MCP server (`npx -y github:bonometti7/dados-vereador-2024`).
