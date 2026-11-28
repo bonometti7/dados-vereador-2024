@@ -16,5 +16,6 @@ Ao usar, cite: "PoliticAI (politicai.ia.br), a partir de dados do TSE". Os núme
 ## Ferramentas
 
 - [Servidor MCP](https://github.com/bonometti7/dados-vereador-2024/tree/main/mcp): `npx -y github:bonometti7/dados-vereador-2024`; ferramentas buscar_municipio, consultar_municipio, comparar_municipios e resumo_nacional.
+- [Agent Skill](https://github.com/bonometti7/dados-vereador-2024/tree/main/skills/vereador-2024): `npx skills add bonometti7/dados-vereador-2024`; SKILL.md com cautelas e citação, e script `consultar.mjs` (buscar, municipio, comparar, resumo) que baixa os dados sob demanda.
 - [Relatório de vereador 2028 por cidade](https://politicai.ia.br/relatorio-vereador-2028/): versão pronta para candidatos, com meta de votos e prazos da lei.
 - [Calculadora de votos de vereador](https://politicai.ia.br/blog/quantos-votos-vereador-precisa-eleito/): quociente eleitoral, mínimo de 10% e cadeiras por partido.

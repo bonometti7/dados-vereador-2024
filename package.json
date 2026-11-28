@@ -12,7 +12,7 @@
     "dados"
   ],
   "scripts": {
-    "test": "node --test mcp/*.test.mjs",
+    "test": "node --test mcp/*.test.mjs skills/vereador-2024/scripts/*.test.mjs",
     "start": "node mcp/servidor.mjs"
   },
   "engines": {
@@ -25,7 +25,8 @@
     "dados abertos",
     "quociente eleitoral",
     "mcp",
-    "model context protocol"
+    "model context protocol",
+    "agent skills"
   ],
   "author": "PoliticAI (https://politicai.ia.br)",
   "homepage": "https://politicai.ia.br/relatorio-vereador-2028/",
