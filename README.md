@@ -38,7 +38,6 @@ cálculo: [PoliticAI](https://politicai.ia.br). Licença dos dados: **CC BY 4.0*
 | [`scripts/vereador_2024.py`](scripts/vereador_2024.py) | Refaz os votos a partir dos arquivos do TSE. |
 | [`scripts/gastos_vereador_2024.py`](scripts/gastos_vereador_2024.py) | Refaz os gastos lendo a prestação de contas direto do TSE, sem baixar o zip de 1,3 GB. |
 | [`mcp/`](mcp/) | Servidor MCP para assistentes de IA consultarem a base. |
-| [`skills/vereador-2024/`](skills/vereador-2024/) | Agent Skill: instruções e script de consulta para agentes de código. |
 
 ## Usar os dados
 
@@ -98,18 +97,12 @@ Testes: `npm test` (Node 18 ou mais novo).
 
 ## Agent Skill
 
-A pasta [`skills/vereador-2024/`](skills/vereador-2024/) é uma Agent Skill no formato aberto `SKILL.md`: ensina
-assistentes compatíveis com Agent Skills a responder perguntas sobre votos e gastos de vereador em 2024, com as
-cautelas de leitura e a citação da fonte. O script `scripts/consultar.mjs` (Node 18+, sem dependências) baixa
-os dados públicos deste repositório sob demanda, então a pasta funciona sozinha.
+A skill que ensina assistentes compatíveis com Agent Skills a consultar esta base fica em repositório próprio:
+[bonometti7/skill-vereador-2024](https://github.com/bonometti7/skill-vereador-2024).
 
 ```bash
-npx skills add bonometti7/dados-vereador-2024
+npx skills add bonometti7/skill-vereador-2024
 ```
-
-Ou copie a pasta `skills/vereador-2024/` para o diretório de skills do seu assistente. Para testar o script
-direto: `node skills/vereador-2024/scripts/consultar.mjs municipio cuiaba MT` (comandos `buscar`, `municipio`,
-`comparar` e `resumo`).
 
 ## Como foi calculado
 
@@ -129,7 +122,7 @@ Detalhes e limitações em [`DICIONARIO.md`](DICIONARIO.md).
 
 - **Dados** (`dados/`): [CC BY 4.0](LICENSE-DADOS.md). Pode copiar, adaptar e republicar, inclusive em uso
   comercial, citando: *PoliticAI (politicai.ia.br), a partir de dados do TSE*.
-- **Código** (`mcp/`, `scripts/`, `skills/`): [MIT](LICENSE).
+- **Código** (`mcp/`, `scripts/`): [MIT](LICENSE).
 - Citação acadêmica: veja [`CITATION.cff`](CITATION.cff) (o botão "Cite this repository" do GitHub usa esse arquivo).
 
 ## English summary
