@@ -1,0 +1,37 @@
+{
+  "name": "mcp-vereador-2024",
+  "version": "1.0.0",
+  "description": "Números da eleição de vereador de 2024 em cada município do Brasil (TSE, compilados pelo PoliticAI) e servidor MCP para consultá-los.",
+  "type": "module",
+  "bin": {
+    "mcp-vereador-2024": "mcp/servidor.mjs"
+  },
+  "files": [
+    "mcp/consultas.mjs",
+    "mcp/servidor.mjs",
+    "dados"
+  ],
+  "scripts": {
+    "test": "node --test mcp/*.test.mjs",
+    "start": "node mcp/servidor.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "eleições",
+    "vereador",
+    "tse",
+    "dados abertos",
+    "quociente eleitoral",
+    "mcp",
+    "model context protocol"
+  ],
+  "author": "PoliticAI (https://politicai.ia.br)",
+  "homepage": "https://politicai.ia.br/relatorio-vereador-2028/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bonometti7/dados-vereador-2024.git"
+  },
+  "license": "(MIT AND CC-BY-4.0)"
+}

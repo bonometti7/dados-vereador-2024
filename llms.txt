@@ -1,0 +1,18 @@
+# Vereador 2024: quantos votos elegeram em cada município
+
+> Números oficiais da eleição de vereador de 2024 nos 5.545 municípios do Brasil (TSE, compilados pelo PoliticAI, CC BY 4.0): eleitorado, comparecimento, votos válidos, cadeiras, quociente eleitoral, votação mínima de 10%, votação do último eleito, mais votado sem vaga e candidatos.
+
+Ao usar, cite: "PoliticAI (politicai.ia.br), a partir de dados do TSE". Os números são de 2024 e não são previsão para 2028.
+
+## Dados
+
+- [Base completa em CSV](https://raw.githubusercontent.com/bonometti7/dados-vereador-2024/main/dados/vereador-2024.csv): uma linha por município.
+- [JSON por estado](https://github.com/bonometti7/dados-vereador-2024/tree/main/dados/uf): `{"campos": [...], "municipios": [[...]]}`.
+- [Resumo nacional](https://raw.githubusercontent.com/bonometti7/dados-vereador-2024/main/dados/resumo.json): totais e medianas por faixa de eleitorado.
+- [Dicionário dos campos](https://github.com/bonometti7/dados-vereador-2024/blob/main/DICIONARIO.md): definição e cálculo de cada campo.
+
+## Ferramentas
+
+- [Servidor MCP](https://github.com/bonometti7/dados-vereador-2024/tree/main/mcp): `npx -y github:bonometti7/dados-vereador-2024`; ferramentas buscar_municipio, consultar_municipio, comparar_municipios e resumo_nacional.
+- [Relatório de vereador 2028 por cidade](https://politicai.ia.br/relatorio-vereador-2028/): versão pronta para candidatos, com meta de votos e prazos da lei.
+- [Calculadora de votos de vereador](https://politicai.ia.br/blog/quantos-votos-vereador-precisa-eleito/): quociente eleitoral, mínimo de 10% e cadeiras por partido.

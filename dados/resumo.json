@@ -1,0 +1,46 @@
+{
+  "fonte": "TSE, Portal de Dados Abertos: detalhe_votacao_munzona_2024 e votacao_candidato_munzona_2024",
+  "geradoPeloTse": "28/11/2026",
+  "municipios": 5545,
+  "candidatos": 413445,
+  "eleitos": 58140,
+  "percentualCamarasComVirada": 84.2,
+  "medianaMenorVotacaoEleito": 243,
+  "faixas": [
+    {
+      "faixa": "Até 10 mil eleitores",
+      "municipios": 2919,
+      "medianaQuociente": 469,
+      "medianaMenorVotacaoEleito": 153,
+      "percentualCamarasComVirada": 78.7
+    },
+    {
+      "faixa": "De 10 mil a 50 mil",
+      "municipios": 2134,
+      "medianaQuociente": 1278,
+      "medianaMenorVotacaoEleito": 364,
+      "percentualCamarasComVirada": 88.5
+    },
+    {
+      "faixa": "De 50 mil a 200 mil",
+      "municipios": 390,
+      "medianaQuociente": 3742,
+      "medianaMenorVotacaoEleito": 785,
+      "percentualCamarasComVirada": 97.2
+    },
+    {
+      "faixa": "De 200 mil a 1 milhão",
+      "municipios": 91,
+      "medianaQuociente": 10012,
+      "medianaMenorVotacaoEleito": 1964,
+      "percentualCamarasComVirada": 100.0
+    },
+    {
+      "faixa": "Mais de 1 milhão",
+      "municipios": 11,
+      "medianaQuociente": 25601,
+      "medianaMenorVotacaoEleito": 4985,
+      "percentualCamarasComVirada": 100.0
+    }
+  ]
+}
