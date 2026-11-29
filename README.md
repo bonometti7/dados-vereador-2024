@@ -70,7 +70,7 @@ Os mesmos arquivos também são servidos pelo site: `https://politicai.ia.br/dad
 
 ## Servidor MCP
 
-[![dados-vereador-2024 MCP server – quality and maintenance score on Glama](https://glama.ai/mcp/servers/bonometti7/dados-vereador-2024/badges/score.svg)](https://glama.ai/mcp/servers/bonometti7/dados-vereador-2024)
+[![dados-vereador-2024 MCP server – quality and maintenance score on Glama](https://glama.ai/mcp/servers/bonometti7/dados-vereador-2024/badges/score.svg)](https://glama.ai/mcp/servers/bonometti7/dados-vereador-2024) [![mcptry](https://mcptry.com/badge/br.ia.politicai/vereador-2024)](https://mcptry.com/servers/br.ia.politicai/vereador-2024)
 
 O servidor deixa qualquer cliente compatível com o Model Context Protocol (assistentes de IA, editores de
 código e agentes) consultar a base e responder perguntas como "quantos votos elegeram um vereador em
