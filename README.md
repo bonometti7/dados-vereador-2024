@@ -86,6 +86,20 @@ Configuração do cliente (o formato `mcpServers` é o mais comum):
 
 Ou, com o repositório clonado: `"command": "node", "args": ["/caminho/dados-vereador-2024/mcp/servidor.mjs"]`.
 
+Sem instalar nada, o mesmo servidor responde por HTTP em `https://politicai.ia.br/mcp/` (Streamable HTTP, só
+leitura, sem chave), para clientes que aceitam MCP remoto:
+
+```json
+{
+  "mcpServers": {
+    "vereador-2024": { "type": "http", "url": "https://politicai.ia.br/mcp/" }
+  }
+}
+```
+
+No [registro oficial de servidores MCP](https://registry.modelcontextprotocol.io/v0/servers?search=politicai) ele
+aparece como `br.ia.politicai/vereador-2024`; a ficha publicada está em [`server.json`](server.json).
+
 | Ferramenta | O que faz |
 |---|---|
 | `buscar_municipio` | Acha o município pelo nome (parcial, com ou sem acento) e devolve a UF. |
@@ -132,4 +146,4 @@ turnout, valid votes, seats, electoral quotient, the 10% individual threshold, v
 councillor, the highest-voted candidate left without a seat, number of candidates, and campaign spending
 (median spending of elected and non-elected candidates, cost per vote, share of public campaign fund). Source: Brazil's
 Superior Electoral Court (TSE) open data, compiled by [PoliticAI](https://politicai.ia.br). Data under
-CC BY 4.0, code under MIT. Includes a dependency-free MCP server (`npx -y github:bonometti7/dados-vereador-2024`).
+CC BY 4.0, code under MIT. Includes a dependency-free MCP server (`npx -y github:bonometti7/dados-vereador-2024`), also available as a remote server at `https://politicai.ia.br/mcp/` (`br.ia.politicai/vereador-2024` in the official MCP Registry).
