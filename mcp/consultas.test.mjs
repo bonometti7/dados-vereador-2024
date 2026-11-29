@@ -38,7 +38,11 @@ test('protocolo: initialize, tools/list e tools/call', () => {
   assert.equal(init.result.protocolVersion, '2025-06-18');
   assert.equal(responder({ jsonrpc: '2.0', method: 'notifications/initialized' }), null);
   const lista = responder({ jsonrpc: '2.0', id: 2, method: 'tools/list' });
-  assert.deepEqual(lista.result.tools.map((t) => t.name), ['buscar_municipio', 'consultar_municipio', 'comparar_municipios', 'resumo_nacional']);
+  assert.deepEqual(lista.result.tools.map((t) => t.name), [
+    'buscar_municipio', 'consultar_municipio', 'comparar_municipios', 'resumo_nacional',
+    'consultar_prefeito', 'comparar_prefeitos', 'resumo_prefeitos',
+  ]);
+  assert.ok(lista.result.tools.every((t) => t.annotations.readOnlyHint));
   const chamada = responder({ jsonrpc: '2.0', id: 3, method: 'tools/call', params: { name: 'consultar_municipio', arguments: { municipio: 'Cuiabá', uf: 'MT' } } });
   assert.equal(chamada.result.structuredContent.municipio, 'Cuiabá');
   const erro = responder({ jsonrpc: '2.0', id: 4, method: 'tools/call', params: { name: 'consultar_municipio', arguments: { municipio: 'X', uf: 'ZZ' } } });
@@ -58,7 +62,7 @@ test('servidor responde pela entrada e saída padrão', async () => {
   filho.stdin.write(`${JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'tools/list' })}\n`);
   const resposta = await saida;
   filho.kill();
-  assert.equal(resposta.result.tools.length, 4);
+  assert.equal(resposta.result.tools.length, 7);
 });
 
 test('consulta traz os gastos de 2024 do município', () => {

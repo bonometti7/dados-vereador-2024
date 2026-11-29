@@ -1,8 +1,8 @@
-# Vereador 2024: quantos votos e quanto dinheiro elegeram em cada município
+# Vereador e prefeito 2024: quantos votos e quanto dinheiro elegeram em cada município
 
-> Números oficiais da eleição de vereador de 2024 nos 5.545 municípios do Brasil (TSE, compilados pelo PoliticAI, CC BY 4.0): eleitorado, comparecimento, votos válidos, cadeiras, quociente eleitoral, votação mínima de 10%, votação do último eleito, mais votado sem vaga, candidatos e gastos de campanha (gasto mediano de eleitos e não eleitos, custo por voto, peso do fundo eleitoral).
+> Números oficiais da eleição de vereador de 2024 nos 5.545 municípios do Brasil (TSE, compilados pelo PoliticAI, CC BY 4.0): eleitorado, comparecimento, votos válidos, cadeiras, quociente eleitoral, votação mínima de 10%, votação do último eleito, mais votado sem vaga, candidatos e gastos de campanha (gasto mediano de eleitos e não eleitos, custo por voto, peso do fundo eleitoral). Também a eleição de prefeito de 2024 em 5.528 municípios: turno decisivo, partido, votos e % do eleito, segundo colocado, margem, eleito também em 2020, gasto do eleito e do segundo e custo por voto.
 
-Ao usar, cite: "PoliticAI (politicai.ia.br), a partir de dados do TSE". Os números são de 2024 e não são previsão para 2028.
+Ao usar, cite: "PoliticAI (politicai.ia.br), a partir de dados do TSE". Os números são de 2024 e não são previsão para 2028. Em prefeito, "eleito também em 2020" é um piso: vice que assumiu ou eleito em suplementar não conta.
 
 ## Dados
 
@@ -11,11 +11,15 @@ Ao usar, cite: "PoliticAI (politicai.ia.br), a partir de dados do TSE". Os núme
 - [Resumo nacional](https://raw.githubusercontent.com/bonometti7/dados-vereador-2024/main/dados/resumo.json): totais e medianas por faixa de eleitorado.
 - [Gastos por município](https://raw.githubusercontent.com/bonometti7/dados-vereador-2024/main/dados/vereador-2024-gastos.csv): gasto mediano de eleitos e não eleitos, custo por voto e peso do fundo eleitoral.
 - [Resumo de gastos](https://raw.githubusercontent.com/bonometti7/dados-vereador-2024/main/dados/gastos-resumo.json): país e faixas de eleitorado, origem do dinheiro dos eleitos e eleitos por quarto de gasto.
+- [Prefeito 2024 em CSV](https://raw.githubusercontent.com/bonometti7/dados-vereador-2024/main/dados/prefeito-2024.csv): uma linha por município.
+- [Prefeito 2024, JSON por estado](https://github.com/bonometti7/dados-vereador-2024/tree/main/dados/prefeito/uf): mesmo formato compacto.
+- [Resumo nacional de prefeito](https://raw.githubusercontent.com/bonometti7/dados-vereador-2024/main/dados/prefeito/resumo.json): medianas e percentuais do país e por faixa de eleitorado.
 - [Dicionário dos campos](https://github.com/bonometti7/dados-vereador-2024/blob/main/DICIONARIO.md): definição e cálculo de cada campo.
 
 ## Ferramentas
 
-- [Servidor MCP](https://github.com/bonometti7/dados-vereador-2024/tree/main/mcp): `npx -y github:bonometti7/dados-vereador-2024`; ferramentas buscar_municipio, consultar_municipio, comparar_municipios e resumo_nacional.
+- [Servidor MCP](https://github.com/bonometti7/dados-vereador-2024/tree/main/mcp): `npx -y github:bonometti7/dados-vereador-2024`; ferramentas buscar_municipio, consultar_municipio, comparar_municipios e resumo_nacional (vereador); consultar_prefeito, comparar_prefeitos e resumo_prefeitos (prefeito).
 - [Agent Skill](https://github.com/bonometti7/skill-vereador-2024): `npx skills add bonometti7/skill-vereador-2024`; SKILL.md com cautelas, citação da fonte e script de consulta sem dependências.
 - [Relatório de vereador 2028 por cidade](https://politicai.ia.br/relatorio-vereador-2028/): versão pronta para candidatos, com meta de votos e prazos da lei.
+- [Relatório de prefeito 2028 por cidade](https://politicai.ia.br/relatorio-prefeito-2028/): resultado de 2024 e referência para 2028.
 - [Calculadora de votos de vereador](https://politicai.ia.br/blog/quantos-votos-vereador-precisa-eleito/): quociente eleitoral, mínimo de 10% e cadeiras por partido.

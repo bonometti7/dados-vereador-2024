@@ -1,0 +1,95 @@
+{
+  "fonte": "TSE, Portal de Dados Abertos: votacao_candidato_munzona_2024, detalhe_votacao_munzona_2024, consulta_cand_2024, consulta_cand_2020 e prestacao_de_contas_eleitorais_candidatos_2024",
+  "geradoPeloTse": "29/11/2026",
+  "municipios": 5528,
+  "candidatos": 14694,
+  "municipiosSemPrimeiroTurnoNoArquivo": [
+    "SE Aracaju"
+  ],
+  "municipiosSemEleitoNaTotalizacao": 33,
+  "brasil": {
+    "municipios": 5528,
+    "medianaPctEleito": 58.22,
+    "medianaMargemPct": 18.52,
+    "pctDecididasPorMenosDe5Pontos": 15.3,
+    "pctCandidatoUnico": 5.2,
+    "pctReeleitos": 42.3,
+    "medianaGastoEleito": 141327.51,
+    "medianaCustoPorVotoEleito": 28.58,
+    "pctEleitoGastouMaisQueSegundo": 65.6,
+    "pctReceitaFefcEleitos": 69.3,
+    "cidadesComSegundoTurno": 51
+  },
+  "faixas": [
+    {
+      "faixa": "Até 10 mil eleitores",
+      "municipios": 2899,
+      "medianaPctEleito": 59.01,
+      "medianaMargemPct": 18.25,
+      "pctDecididasPorMenosDe5Pontos": 15.1,
+      "pctCandidatoUnico": 8.2,
+      "pctReeleitos": 43.0,
+      "medianaGastoEleito": 99929.8,
+      "medianaCustoPorVotoEleito": 37.41,
+      "pctEleitoGastouMaisQueSegundo": 64.8,
+      "pctReceitaFefcEleitos": 70.2,
+      "cidadesComSegundoTurno": 0
+    },
+    {
+      "faixa": "De 10 mil a 50 mil",
+      "municipios": 2140,
+      "medianaPctEleito": 57.53,
+      "medianaMargemPct": 18.34,
+      "pctDecididasPorMenosDe5Pontos": 15.7,
+      "pctCandidatoUnico": 2.3,
+      "pctReeleitos": 42.6,
+      "medianaGastoEleito": 168450.0,
+      "medianaCustoPorVotoEleito": 22.32,
+      "pctEleitoGastouMaisQueSegundo": 67.4,
+      "pctReceitaFefcEleitos": 68.2,
+      "cidadesComSegundoTurno": 0
+    },
+    {
+      "faixa": "De 50 mil a 200 mil",
+      "municipios": 386,
+      "medianaPctEleito": 56.34,
+      "medianaMargemPct": 20.21,
+      "pctDecididasPorMenosDe5Pontos": 16.1,
+      "pctCandidatoUnico": 0.3,
+      "pctReeleitos": 37.3,
+      "medianaGastoEleito": 595287.73,
+      "medianaCustoPorVotoEleito": 17.38,
+      "pctEleitoGastouMaisQueSegundo": 62.3,
+      "pctReceitaFefcEleitos": 68.4,
+      "cidadesComSegundoTurno": 0
+    },
+    {
+      "faixa": "De 200 mil a 1 milhão",
+      "municipios": 92,
+      "medianaPctEleito": 58.38,
+      "medianaMargemPct": 21.14,
+      "pctDecididasPorMenosDe5Pontos": 10.9,
+      "pctCandidatoUnico": 1.1,
+      "pctReeleitos": 32.6,
+      "medianaGastoEleito": 2643509.06,
+      "medianaCustoPorVotoEleito": 24.43,
+      "pctEleitoGastouMaisQueSegundo": 59.3,
+      "pctReceitaFefcEleitos": 72.4,
+      "cidadesComSegundoTurno": 43
+    },
+    {
+      "faixa": "Mais de 1 milhão",
+      "municipios": 11,
+      "medianaPctEleito": 57.64,
+      "medianaMargemPct": 15.28,
+      "pctDecididasPorMenosDe5Pontos": 9.1,
+      "pctCandidatoUnico": 0.0,
+      "pctReeleitos": 45.5,
+      "medianaGastoEleito": 15809534.83,
+      "medianaCustoPorVotoEleito": 31.12,
+      "pctEleitoGastouMaisQueSegundo": 63.6,
+      "pctReceitaFefcEleitos": 80.1,
+      "cidadesComSegundoTurno": 8
+    }
+  ]
+}

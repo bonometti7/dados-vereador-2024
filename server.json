@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "br.ia.politicai/vereador-2024",
-  "title": "Vereador 2024 (TSE, by PoliticAI)",
-  "description": "Official 2024 Brazilian city council election data per municipality: votes, quotient, spending.",
-  "version": "1.1.0",
+  "title": "Vereador e prefeito 2024 (TSE, by PoliticAI)",
+  "description": "Official 2024 Brazilian city council and mayor election data per municipality: votes, spending.",
+  "version": "1.2.0",
   "websiteUrl": "https://politicai.ia.br/relatorio-vereador-2028/",
   "repository": { "url": "https://github.com/bonometti7/dados-vereador-2024", "source": "github" },
   "icons": [{ "src": "https://politicai.ia.br/imagens/marca/politicai-logo-quadrado.png", "mimeType": "image/png", "sizes": ["600x600"] }],

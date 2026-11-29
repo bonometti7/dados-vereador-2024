@@ -1,7 +1,7 @@
 {
   "name": "mcp-vereador-2024",
-  "version": "1.1.0",
-  "description": "Votos e gastos da eleição de vereador de 2024 em cada município do Brasil (TSE, compilados pelo PoliticAI) e servidor MCP para consultá-los.",
+  "version": "1.2.0",
+  "description": "Votos e gastos das eleições de vereador e prefeito de 2024 em cada município do Brasil (TSE, compilados pelo PoliticAI) e servidor MCP para consultá-los.",
   "type": "module",
   "bin": {
     "mcp-vereador-2024": "mcp/servidor.mjs"
@@ -9,6 +9,7 @@
   "files": [
     "mcp/consultas.mjs",
     "mcp/servidor.mjs",
+    "mcp/prefeitos.mjs",
     "dados"
   ],
   "scripts": {
@@ -21,6 +22,7 @@
   "keywords": [
     "eleições",
     "vereador",
+    "prefeito",
     "tse",
     "dados abertos",
     "quociente eleitoral",
