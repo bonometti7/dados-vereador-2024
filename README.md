@@ -62,10 +62,15 @@ const linhas = municipios.map((m) => Object.fromEntries(campos.map((c, i) => [c,
 console.log(linhas.find((l) => l.municipio === 'Porto Velho'));
 ```
 
+Com a biblioteca `datasets`, a base também está no Hugging Face:
+[`bonometti/vereador-2024`](https://huggingface.co/datasets/bonometti/vereador-2024) (configurações `votos` e `gastos`).
+
 Os mesmos arquivos também são servidos pelo site: `https://politicai.ia.br/dados/vereador-2024.csv` e
 `https://politicai.ia.br/dados/vereador-2024/<UF>.json`.
 
 ## Servidor MCP
+
+[![dados-vereador-2024 MCP server – quality and maintenance score on Glama](https://glama.ai/mcp/servers/bonometti7/dados-vereador-2024/badges/score.svg)](https://glama.ai/mcp/servers/bonometti7/dados-vereador-2024)
 
 O servidor deixa qualquer cliente compatível com o Model Context Protocol (assistentes de IA, editores de
 código e agentes) consultar a base e responder perguntas como "quantos votos elegeram um vereador em
